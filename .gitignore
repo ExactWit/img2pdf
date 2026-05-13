@@ -1,0 +1,6 @@
+# 保留 imgs、output 目录本身（见 .gitkeep），不提交其中用户数据
+/imgs/*
+!/imgs/.gitkeep
+
+/output/*
+!/output/.gitkeep
